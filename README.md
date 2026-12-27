@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2574-left-and-right-sum-differences](https://github.com/raushangit0/Leetcode-Questions/tree/master/2574-left-and-right-sum-differences) |
 | [2596-check-knight-tour-configuration](https://github.com/raushangit0/Leetcode-Questions/tree/master/2596-check-knight-tour-configuration) |
 | [3838-weighted-word-mapping](https://github.com/raushangit0/Leetcode-Questions/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/raushangit0/Leetcode-Questions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/raushangit0/Leetcode-Questions/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/raushangit0/Leetcode-Questions/tree/master/0567-permutation-in-string) |
 | [0740-delete-and-earn](https://github.com/raushangit0/Leetcode-Questions/tree/master/0740-delete-and-earn) |
+| [3842-toggle-light-bulbs](https://github.com/raushangit0/Leetcode-Questions/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/raushangit0/Leetcode-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [1200-minimum-absolute-difference](https://github.com/raushangit0/Leetcode-Questions/tree/master/1200-minimum-absolute-difference) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/raushangit0/Leetcode-Questions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/raushangit0/Leetcode-Questions/tree/master/3842-toggle-light-bulbs) |
 ## String Matching
 |  |
 | ------- |
@@ -274,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/raushangit0/Leetcode-Questions/tree/master/2390-removing-stars-from-a-string) |
 | [2596-check-knight-tour-configuration](https://github.com/raushangit0/Leetcode-Questions/tree/master/2596-check-knight-tour-configuration) |
 | [3838-weighted-word-mapping](https://github.com/raushangit0/Leetcode-Questions/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/raushangit0/Leetcode-Questions/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |

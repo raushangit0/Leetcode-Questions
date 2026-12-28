@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/raushangit0/Leetcode-Questions/tree/master/0036-valid-sudoku) |
 | [0347-top-k-frequent-elements](https://github.com/raushangit0/Leetcode-Questions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/raushangit0/Leetcode-Questions/tree/master/0349-intersection-of-two-arrays) |
+| [0383-ransom-note](https://github.com/raushangit0/Leetcode-Questions/tree/master/0383-ransom-note) |
 | [0496-next-greater-element-i](https://github.com/raushangit0/Leetcode-Questions/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/raushangit0/Leetcode-Questions/tree/master/0567-permutation-in-string) |
 | [0740-delete-and-earn](https://github.com/raushangit0/Leetcode-Questions/tree/master/0740-delete-and-earn) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/raushangit0/Leetcode-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/raushangit0/Leetcode-Questions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/raushangit0/Leetcode-Questions/tree/master/0058-length-of-last-word) |
+| [0383-ransom-note](https://github.com/raushangit0/Leetcode-Questions/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/raushangit0/Leetcode-Questions/tree/master/0392-is-subsequence) |
 | [0481-magical-string](https://github.com/raushangit0/Leetcode-Questions/tree/master/0481-magical-string) |
 | [0567-permutation-in-string](https://github.com/raushangit0/Leetcode-Questions/tree/master/0567-permutation-in-string) |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/raushangit0/Leetcode-Questions/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/raushangit0/Leetcode-Questions/tree/master/0383-ransom-note) |
 ## Quickselect
 |  |
 | ------- |

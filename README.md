@@ -319,12 +319,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/raushangit0/Leetcode-Questions/tree/master/0112-path-sum) |
 | [0210-course-schedule-ii](https://github.com/raushangit0/Leetcode-Questions/tree/master/0210-course-schedule-ii) |
 | [2596-check-knight-tour-configuration](https://github.com/raushangit0/Leetcode-Questions/tree/master/2596-check-knight-tour-configuration) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/raushangit0/Leetcode-Questions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0112-path-sum](https://github.com/raushangit0/Leetcode-Questions/tree/master/0112-path-sum) |
 | [0210-course-schedule-ii](https://github.com/raushangit0/Leetcode-Questions/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/raushangit0/Leetcode-Questions/tree/master/0322-coin-change) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/raushangit0/Leetcode-Questions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
@@ -353,10 +355,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/raushangit0/Leetcode-Questions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0112-path-sum](https://github.com/raushangit0/Leetcode-Questions/tree/master/0112-path-sum) |
 ## Binary Tree
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/raushangit0/Leetcode-Questions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0112-path-sum](https://github.com/raushangit0/Leetcode-Questions/tree/master/0112-path-sum) |
 ## Graph Theory
 |  |
 | ------- |
